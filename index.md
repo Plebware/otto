@@ -1,92 +1,57 @@
 ---
 layout: default
-title: Otto's Archive
+title: "Othello Verrocchio Archive."
+description: "The literary home of Othello Cody Verrocchio, with original writing, fiction, essays and creative exploration."
 ---
 
-# OTTO'S ARCHIVE
-----
-<!-- ===== PLEBWARE CONSOLE ===== -->
-{% include dashboard.html %}
+<div class="pw-home">
 
-----
-# ✍️ OTHELLO VERROCCHIO ARCHIVE 
+<section class="pw-hero pw-hero-single">
+  <div class="pw-hero-copy">
+    <p class="pw-eyebrow">The literary archive of Otto Brinkmeier.</p>
+    <h1>Othello Cody Verrocchio.</h1>
+    <p class="pw-hero-lead">A home for original writing, imaginative fiction, thoughtful essays and independent creative work. This is where the writer has room to develop a voice, explore ideas and publish work written in his own words.</p>
+    <div class="pw-actions">
+      <a class="pw-button" href="https://plebware.github.io/author/fiction/">Explore the fiction archive →</a>
+      <a class="pw-button pw-button-secondary" href="https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html">Meet the person behind the pen</a>
+    </div>
+  </div>
+</section>
 
-----
-## Writing • Reflection • Fiction • Documentation
+<section class="pw-section" aria-labelledby="othello-purpose">
+  <div class="pw-section-head"><div><p class="pw-eyebrow">One writer. A distinct literary identity.</p><h2 id="othello-purpose">A place for the written word.</h2></div></div>
+  <p class="pw-section-intro">Othello is the literary identity of Otto Brinkmeier. This archive is intended for original work written independently by the author: stories, essays, observations and creative experiments. It is separate from the general technology library and from Otto's personal life record. The repository's own banner remains part of its identity; the presentation below follows the shared PlebWare Ecco design.</p>
+  <div class="pw-feature-grid">
+    <a class="pw-feature" href="https://plebware.github.io/author/fiction/"><div class="pw-feature-copy"><p class="pw-eyebrow">Imagination.</p><h3>Fiction and speculative worlds.</h3><p>Science fiction, short stories, imagined futures and the questions that make a fictional world worth exploring.</p></div></a>
+    <a class="pw-feature" href="https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html"><div class="pw-feature-copy"><p class="pw-eyebrow">Experience.</p><h3>Essays and observations.</h3><p>Personal perspectives, considered arguments and reflections drawn from a lifetime of learning and practical experience.</p></div></a>
+    <a class="pw-feature" href="https://plebware.github.io/developer/plebmachine-tech-papers/"><div class="pw-feature-copy"><p class="pw-eyebrow">Ideas and systems.</p><h3>Technology through a writer's eyes.</h3><p>Explore the relationship between technology, people, imagination and the future through the wider PlebWare library.</p></div></a>
+  </div>
+</section>
 
-Welcome to the legacy and personal archive of **Otto Brinkmeier**.
+<section class="pw-section" aria-labelledby="othello-featured">
+  <div class="pw-section-head"><div><p class="pw-eyebrow">Selected reading.</p><h2 id="othello-featured">Featured writing.</h2></div></div>
+  <p class="pw-section-intro">These selected pieces are already published in the main PlebWare library. New independent work will have its home here as the Othello archive grows.</p>
+  <div class="pw-article-grid">
+    <article class="pw-article-card"><span class="pw-article-mode">Science fiction</span><h3><a href="https://plebware.github.io/author/fiction/2026/12/01/thirteen-square-metre-paradox.html">Cybercat and Armadillo: The Thirteen-Square-Metre Paradox.</a></h3><p>A Johannesburg story that blends future technology, humour and everyday human experience.</p><a class="pw-read-link" href="https://plebware.github.io/author/fiction/2026/12/01/thirteen-square-metre-paradox.html">Read the story →</a></article>
+    <article class="pw-article-card"><span class="pw-article-mode">Worldbuilding</span><h3><a href="https://plebware.github.io/author/fiction/2026/07/23/the-lore-behind-my-science-fiction-universe.html">The Lore Behind My Science Fiction Universe!</a></h3><p>A look at the history, factions, standards and ideas behind a developing fictional universe.</p><a class="pw-read-link" href="https://plebware.github.io/author/fiction/2026/07/23/the-lore-behind-my-science-fiction-universe.html">Explore the lore →</a></article>
+    <article class="pw-article-card"><span class="pw-article-mode">Author introduction</span><h3><a href="https://plebware.github.io/author/fiction/2026/09/20/ocv.html">Othello's First Post.</a></h3><p>The introduction to Othello Cody Verrocchio and the creative identity behind the writing.</p><a class="pw-read-link" href="https://plebware.github.io/author/fiction/2026/09/20/ocv.html">Read the introduction →</a></article>
+  </div>
+</section>
 
-The Banner above has a rare image of **Otto aged 16** with his **present 63-year-old likeness** in the foreground 
+<section class="pw-section" aria-labelledby="othello-ecosystem">
+  <div class="pw-section-head"><div><p class="pw-eyebrow">Connected work.</p><h2 id="othello-ecosystem">Part of the PlebWare ecosystem.</h2></div></div>
+  <p class="pw-section-intro">The literary archive has its own purpose, but it belongs to a wider collection of people and projects. Follow the links that connect writing, personal history, creative production and technology.</p>
+  <div class="pw-ecosystem-links">
+    <a href="https://plebware.github.io/"><strong>PlebWare publishing hub</strong><span>Research, practical knowledge, learning and creative work.</span></a>
+    <a href="https://plebware.github.io/PlebMachine/"><strong>PlebMachine</strong><span>The technical project exploring human-centred Linux desktop orchestration.</span></a>
+    <a href="https://plebware.github.io/juelz-plebcore/"><strong>Juelz PlebCore</strong><span>Jullian's music, audio production and creative archive.</span></a>
+    <a href="https://plebware.github.io/author/non-fiction/2026/11/26/otto-the-man-behind-plebware.html"><strong>Otto's biography</strong><span>The life and experiences behind the author and PlebWare.</span></a>
+  </div>
+</section>
 
-This space exists for:
+<section class="pw-bottom-cta">
+  <div><h2>Every story begins with an idea.</h2><p>Othello is a growing literary archive. New original work will be added as it is written, refined and ready to meet its readers.</p></div>
+  <a class="pw-button" href="https://plebware.github.io/author/fiction/">Explore published writing →</a>
+</section>
 
-- A deeper look at the driving force behind PlebWare
-- A Dedicated About Otto Brinkmeier Section
-- Personal writings
-
-Written under identities including:
-
-- Otto Brinkmeier
-- O.C. Verrocchio
-- Cody – Dei Scriptor
-
----
-
-## ACTIVE ARCHIVES
-
-### [Fiction](https://plebware.github.io/author/fiction/)
-Explorations into speculative technology, dystopian systems, AI, and human resilience.
-
-### [Devotionals](https://plebware.github.io/author/devotions/)
-Faith-centred writings, reflections, and spiritual observations.
-
-### [Development Journals](https://plebware.github.io/developer/plebmachine-tech-papers/)
-Thoughts and experiences from ongoing Linux and PlebMachine development.
-
-
-----
-
-## CURRENT WRITING PROJECTS
-
-| Project | Status |
-|---|---|
-| Science Fiction Universe | Expanding |
-| PlebMachine Lore Concepts | Active |
-| Linux Reflections | Ongoing |
-| Devotional Archive | Growing |
-
----
-
-## LINKED SYSTEMS
-
-### Main Operations Hub
-- [Plebware Control Centre](https://Plebware.github.io/Plebware/)
-
-### Technical Core
-- [PlebMachine Core](https://Plebware.github.io/PlebMachine/)
-
----
-
-## AUTHOR NOTES
-
-This archive is built around authenticity, experimentation, resilience, and curiosity.
-
-The work documented here reflects both technical exploration and human experience.
-
-Some entries are structured.
-Some are experimental.
-Some are unfinished thoughts preserved intentionally.
-
----
-
-## GUIDING IDEA
-
-Technology should remain connected to humanity.
-
-Systems matter.
-But so do stories.
-
----
-
-### Otto Archive
-Writing • Linux • Fiction • Reflection
+</div>
