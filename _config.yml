@@ -9,3 +9,6 @@ plugins:
   - jekyll-sitemap
 
 remote_theme: Plebware/pleb-theme
+project_section_slug: "writing"
+project_section_name: "Othello Archive"
+project_theme: "othello"
