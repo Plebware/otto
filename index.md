@@ -65,3 +65,5 @@ description: "The literary home of Othello Cody Verrocchio, with original writin
 </section>
 
 </div>
+
+<!-- Refresh archive cards after shared heading-wrap and grid update. -->
