@@ -18,6 +18,16 @@ description: "The literary home of Othello Cody Verrocchio, with original writin
   </div>
 </section>
 
+<div class="pw-home">
+<section class="pw-section" aria-labelledby="othello-categories">
+  <div class="pw-section-head"><div><p class="pw-eyebrow">Explore the archive.</p><h2 id="othello-categories">Browse Othello by subject.</h2></div></div>
+  <p class="pw-section-intro">Explore the seven literary areas that organise personal history, essays, science fiction, short fiction, worldbuilding, writing research and completed works.</p>
+  {% include project-category-index.html section_slug="writing" %}
+</section>
+</div>
+
+
+
 <section class="pw-section" aria-labelledby="othello-purpose">
   <div class="pw-section-head"><div><p class="pw-eyebrow">One writer. A distinct literary identity.</p><h2 id="othello-purpose">A place for the written word.</h2></div></div>
   <p class="pw-section-intro">Othello is the literary identity of Otto Brinkmeier. This archive is intended for original work written independently by the author: stories, essays, observations and creative experiments. It is separate from the general technology library and from Otto's personal life record. The repository's own banner remains part of its identity; the presentation below follows the shared PlebWare Ecco design.</p>
