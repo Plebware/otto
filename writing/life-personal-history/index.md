@@ -23,6 +23,6 @@ description: "Personal history, memories and first-person accounts that preserve
       <div class="pw-article-grid">{% for post in project_section_posts %}
         <article class="pw-article-card"><span class="pw-article-mode">Othello · Life & Personal History</span><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>{% if post.description %}<p>{{ post.description | escape }}</p>{% elsif post.excerpt %}<p>{{ post.excerpt | strip_html | truncate: 150 }}</p>{% endif %}<a class="pw-read-link" href="{{ post.url | relative_url }}">Read more →</a></article>
       {% endfor %}</div>
-    {% else %}<p class="pw-section-intro">This section is ready for its first original works and resources. New material filed here will appear automatically.</p>{% endif %}
+    {% else %}<p class="pw-section-intro"> Countless stories are waiting to be told and valuable life lessons worth remembering and sharing. I ask only for your patience as I gradually revisit, recall and record the experiences that have shaped my life. Every memory has a story, and every story has something worth preserving.</p>{% endif %}
   </section>
 </div>
